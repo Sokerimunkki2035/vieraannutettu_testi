@@ -3,20 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vieraannuttamistesti - Itsearviointi</title>
+    
+    <title>Vieraannuttamistesti - Oletko vieraannutettu? | Itsearviointi ja tuki</title>
+    <meta name="description" content="Tee vieraannuttamistesti ja arvioi tilanteesi. Tietoa ja tukea lapsen vieraannuttamiseen liittyen. Yhteistyössä ILA ry:n aktiivien kanssa.">
+    <meta name="keywords" content="vieraannuttaminen, vieraannutettu, testi, lapsen vieraannuttaminen, huoltajuuskiista, etävanhempi, ILA ry">
+    <link rel="canonical" href="https://sokerimunkki2035.github.io/vieraannutettu_testi/" />
+
     <style>
-        body { font-family: -apple-system, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
-        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
-        h1 { color: #2c3e50; font-size: 1.5rem; text-align: center; }
-        .disclaimer { font-size: 0.85rem; color: #666; font-style: italic; border-bottom: 1px solid #ddd; padding-bottom: 10px; margin-bottom: 20px; }
-        .question { display: none; }
-        .question.active { display: block; }
-        button { display: block; width: 100%; padding: 12px; margin: 10px 0; border: none; border-radius: 8px; background: #3498db; color: white; cursor: pointer; font-size: 1rem; transition: background 0.3s; }
-        button:hover { background: #2980b9; }
-        .info-box { background: #e8f4fd; padding: 15px; border-left: 5px solid #3498db; margin-top: 15px; display: none; }
-        .progress { text-align: center; font-size: 0.9rem; color: #999; margin-bottom: 10px; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 650px; margin: 0 auto; padding: 20px; background-color: #f0f2f5; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        h1 { color: #1a73e8; font-size: 1.6rem; text-align: center; margin-bottom: 10px; }
+        .disclaimer { font-size: 0.85rem; color: #555; font-style: italic; border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 20px; text-align: center; }
+        .question-box h3 { font-size: 1.2rem; color: #2c3e50; margin-bottom: 20px; }
+        button { display: block; width: 100%; padding: 14px; margin: 12px 0; border: none; border-radius: 10px; background: #1a73e8; color: white; cursor: pointer; font-size: 1rem; font-weight: 500; transition: background 0.2s; }
+        button:hover { background: #1557b0; }
+        .progress { text-align: center; font-size: 0.85rem; color: #777; margin-bottom: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
         .result-screen { display: none; text-align: center; }
-        .link-list { text-align: left; background: #fff; padding: 15px; border-radius: 8px; }
+        .link-list { text-align: left; background: #f8f9fa; padding: 20px; border-radius: 10px; margin: 20px 0; border: 1px solid #e1e4e8; }
+        .seo-text { margin-top: 40px; padding: 20px; font-size: 0.9rem; color: #666; border-top: 1px solid #ddd; line-height: 1.8; }
+        .seo-text h2 { font-size: 1.1rem; color: #444; }
     </style>
 </head>
 <body>
@@ -24,28 +29,40 @@
 <div class="card">
     <h1>Oletko vieraannutettu?</h1>
     <div class="disclaimer">
-        Tämä testi on tarkoitettu itsetutkiskeluun. Sovellus ei anna lakineuvontaa. Käänny asiantuntijoiden puoleen (lastenvalvoja, lakimies).
+        Tämä testi on tarkoitettu itsetutkiskeluun ja tilanteen arvioimiseen. 
+        Sovellus ei anna virallista lakineuvontaa. Käänny aina asiantuntijoiden puoleen.
     </div>
 
     <div id="quiz-container">
-        <div id="progress" class="progress">Kysymys 1 / 22</div>
-        
-        <div id="question-area"></div>
+        <div id="progress" class="progress">Ladataan testiä...</div>
+        <div id="question-area" class="question-box"></div>
     </div>
 
     <div id="result-screen" class="result-screen">
         <h2>Testi suoritettu</h2>
-        <p>Jos vastasit moniin kysymyksiin haasteellisesti, suosittelemme hakemaan tukea.</p>
+        <p>Kiitos vastauksistasi. Jos koet haasteita useissa kohdissa, on tärkeää hakea tukea ajoissa.</p>
         <div class="link-list">
-            <strong>Tärkeät järjestöt:</strong>
+            <strong>Hyödyllisiä linkkejä ja tukea:</strong>
             <ul>
-                <li>Isät lasten asialla ry (ILA ry)</li>
-                <li>Elatusvelvollisten liitto ry</li>
-                <li>Miessakit ry</li>
+                <li><a href="https://isatlastenasialla.fi" target="_blank">Isät lasten asialla ry (ILA ry)</a></li>
+                <li><a href="https://www.elatusvelvolliset.fi" target="_blank">Elatusvelvollisten liitto ry</a></li>
+                <li><a href="https://www.miessakit.fi" target="_blank">Miessakit ry</a></li>
+                <li><a href="https://vieraannutettu.wordpress.com" target="_blank">Vieraannutettu-blogi</a></li>
             </ul>
         </div>
         <button onclick="location.reload()">Tee testi uudelleen</button>
     </div>
+</div>
+
+<div class="seo-text">
+    <h2>Tietoa vieraannuttamisesta ja testistä</h2>
+    <p>
+        Vieraannuttaminen on ilmiö, jossa lapsen suhdetta toiseen vanhempaan vaikeutetaan tai se pyritään katkaisemaan eron jälkeen. 
+        Tämä <strong>vieraannuttamistesti</strong> on kehitetty auttamaan vanhempia tunnistamaan merkkejä vieraannuttamisesta varhaisessa vaiheessa. 
+        Testi on toteutettu yhteistyössä <em>vieraannutettu.wordpress.com</em> ylläpitäjän ja <em>ILA ry</em> aktiivien kanssa. 
+        Muista, että vieraannuttaminen on haitallista lapsen kehitykselle ja apua on saatavilla.
+    </p>
+    <p>#vieraannuttaminen #vieraannutettu #vieraannuttamistesti #huoltajuuskiista #lapsenedu</p>
 </div>
 
 <script>
@@ -80,6 +97,7 @@ function renderQuestion() {
     if (currentStep >= questions.length) {
         document.getElementById('quiz-container').style.display = 'none';
         document.getElementById('result-screen').style.display = 'block';
+        window.scrollTo(0,0);
         return;
     }
 
